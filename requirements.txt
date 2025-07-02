@@ -1,0 +1,9 @@
+streamlit
+selenium
+beautifulsoup4
+pandas
+requests
+webdriver-manager
+fake-useragent
+streamlit-extras
+streamlit-aggrid
